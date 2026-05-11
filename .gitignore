@@ -1,0 +1,19 @@
+# Build folders
+[Bb]in/
+[Oo]bj/
+out/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Packages
+packages/
+*.nupkg
+
+# OS files
+.DS_Store
+Thumbs.db
